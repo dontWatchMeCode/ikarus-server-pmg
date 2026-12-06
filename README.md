@@ -1,23 +1,18 @@
 # Ikarus Server PMG
 
-Custom check scripts for connecting Proxmox Mail Gateway to Ikarus Scan Server.
-Requires an Ikarus Scan Server license.
+Ikarus Scan Server installer and scan test script for a Proxmox Mail Gateway integration. Requires an Ikarus Scan Server license.
 
 ## Install
 
-Run the install script on Debian or Ubuntu; it downloads and installs the current package from [fx.ikarus.at/scan.server](https://fx.ikarus.at/scan.server/):
+On amd64 Debian or Ubuntu, run the installer to fetch the package from [fx.ikarus.at/scan.server](https://fx.ikarus.at/scan.server/):
 
 ```sh
 sudo sh install/debian_based.sh
 ```
 
-The custom check scripts are in `script/`. The interface they implement is described in the [Proxmox admin guide](https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.html#pmgconfig_custom_check).
+`script/run.sh` tests the `http://<host>/virusscan` endpoint. See the [Proxmox admin guide](https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.html#pmgconfig_custom_check) for the custom check interface.
 
-## Use
-
-Scan endpoint: `http://<host>/virusscan`.
-
-## Tested environments
+## Environments tested in 2021
 
 ### Working
 
