@@ -25,3 +25,7 @@ See the [Proxmox admin guide](https://pmg.proxmox.com/pmg-docs/pmg-admin-guide.h
 
 - Ubuntu 20.04 [Docker]
 - `debian:stable` [Docker]
+
+## License
+
+MIT, see [LICENSE](LICENSE). The Ikarus Scan Server itself is proprietary and not part of this repository.
